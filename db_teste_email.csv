@@ -1,0 +1,21 @@
+id,nome,email,telefone,cidade,empresa,mensagem,status
+1,Ana Silva,ana@email.com,11999990001,São Paulo,TechSoft,"Olá Ana, temos uma novidade para você!",ativo
+2,João Pereira,joao@email.com,11999990002,Rio de Janeiro,DataCorp,"João, sua inscrição foi confirmada.",ativo
+3,Maria Oliveira,maria@email.com,11999990003,Belo Horizonte,InovaTI,"Maria, confira nosso novo produto.",inativo
+4,Carlos Santos,carlos@email.com,11999990004,Curitiba,WebSolutions,"Carlos, sua fatura está disponível.",ativo
+5,Lucas Mendes,lucas@email.com,11999990005,Porto Alegre,CloudNet,"Lucas, seu pedido foi enviado!",ativo
+6,Beatriz Costa,beatriz@email.com,11999990006,Salvador,AlphaTech,"Beatriz, temos um desconto exclusivo para você.",ativo
+7,Rafael Lima,rafael@email.com,11999990007,Fortaleza,CodeWorks,"Rafael, sua conta foi atualizada.",inativo
+8,Juliana Rocha,juliana@email.com,11999990008,Brasília,NextGen,"Juliana, veja as novidades da semana.",ativo
+9,Pedro Alves,pedro@email.com,11999990009,Recife,DigitalX,"Pedro, sua senha foi alterada com sucesso.",ativo
+10,Camila Torres,camila@email.com,11999990010,Manaus,SoftPlus,"Camila, você recebeu uma nova mensagem.",ativo
+11,Bruno Azevedo,bruno@email.com,11999990011,Campinas,ByteForce,"Bruno, sua assinatura foi renovada.",inativo
+12,Larissa Gomes,larissa@email.com,11999990012,Florianópolis,MegaData,"Larissa, aproveite nossa promoção especial.",ativo
+13,Felipe Martins,felipe@email.com,11999990013,Vitória,SmartSys,"Felipe, seu cadastro foi aprovado.",ativo
+14,Natália Cunha,natalia@email.com,11999990014,Natal,DevHouse,"Natália, temos novidades no seu plano.",ativo
+15,Thiago Ribeiro,thiago@email.com,11999990015,João Pessoa,CyberTech,"Thiago, seu relatório está pronto.",ativo
+16,Isabela Nogueira,isabela@email.com,11999990016,Belém,NetCloud,"Isabela, veja as atualizações do sistema.",inativo
+17,Gabriel Souza,gabriel@email.com,11999990017,Goiânia,AI Systems,"Gabriel, seu pagamento foi confirmado.",ativo
+18,Mariana Pacheco,mariana@email.com,11999990018,Aracaju,WebPrime,"Mariana, confira as dicas personalizadas.",ativo
+19,Diego Fernandes,diego@email.com,11999990019,Maceió,InfoTech,"Diego, sua conta precisa de verificação.",ativo
+20,Paula Batista,paula@email.com,11999990020,São Luís,DataVision,"Paula, temos uma oferta exclusiva para você!",ativo
